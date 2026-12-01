@@ -15,7 +15,7 @@ if imc < 18.5:
 elif imc <= 24.9:
     print("peso normal")
 elif imc <= 29.9:
-    print("acima dopeso")
+    print("acima do peso")
 elif imc <= 34.9:
     print("obesidade grau 1")
 elif imc <= 39.9:
